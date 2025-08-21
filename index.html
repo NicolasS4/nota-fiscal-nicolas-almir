@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nota Fiscal Eletrônica</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="nota-fiscal-container">
+        <div class="nota-header">
+            <div class="logo">
+                <i class="fas fa-receipt"></i>Softex Pernambuco
+            </div>
+            <h1>Nota Fiscal</h1>
+            <p>Documento fiscal emitido e armazenado digitalmente</p>
+        </div>
+
+        <div class="nota-status">
+            <i class="fas fa-check-circle"></i>
+            <span>Autorizada - 21/11/2025 14:28:35</span>
+        </div>
+
+        <div class="nota-content">
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-info-circle"></i>
+                    <span>Informações da Nota</span>
+                </div>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <div class="info-label">Número:</div>
+                        <div class="info-value">123.456.789</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Série:</div>
+                        <div class="info-value">1</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Emissão:</div>
+                        <div class="info-value">11/11/2025 14:28:35</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Chave de Acesso:</div>
+                        <div class="info-value">3523 1109 2345 8900 1234 5678 9012 3456 7890 1234 5678 9012</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="double-section">
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-user"></i>
+                        <span>Emitente</span>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Nome/Razão Social:</div>
+                        <div class="info-value">Softex Pernambuco</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">CNPJ:</div>
+                        <div class="info-value">12.345.678/0001-90</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Endereço:</div>
+                        <div class="info-value">Universidade do Estado do Pará - Centro de Ciências Sociais e Educação
+                            (UEPA - CCSE)</div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-user"></i>
+                        <span>Destinatário</span>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Nome/Razão Social:</div>
+                        <div class="info-value">Nicolas A.</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">CPF:</div>
+                        <div class="info-value">123.456.789-00</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Endereço:</div>
+                        <div class="info-value">Icoaraci - Belém</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Produtos/Serviços</span>
+                </div>
+                <table class="products-table">
+                    <thead>
+                        <tr>
+                            <th>Código</th>
+                            <th>Descrição</th>
+                            <th>Qtd</th>
+                            <th>Unidade</th>
+                            <th>Valor Unit.</th>
+                            <th>Valor Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>P001</td>
+                            <td>Curso</td>
+                            <td>1</td>
+                            <td>UN</td>
+                            <td>R$ 1.299,90</td>
+                            <td>R$ 1.299,90</td>
+                        </tr>
+                        <tr>
+                            <td>P045</td>
+                            <td>Material</td>
+                            <td>1</td>
+                            <td>UN</td>
+                            <td>R$ 49,90</td>
+                            <td>R$ 49,90</td>
+                        </tr>
+                        <tr>
+                            <td>S002</td>
+                            <td>Aplicação</td>
+                            <td>1</td>
+                            <td>UN</td>
+                            <td>R$ 29,90</td>
+                            <td>R$ 29,90</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="double-section">
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-money-bill"></i>
+                        <span>Valores</span>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Valor dos Produtos:</div>
+                        <div class="info-value">R$ 1.349,80</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Valor dos Serviços:</div>
+                        <div class="info-value">R$ 29,90</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Descontos:</div>
+                        <div class="info-value">R$ 0,00</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Valor Total:</div>
+                        <div class="info-value total">R$ 1.379,70</div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="section-title">
+                        <i class="fas fa-credit-card"></i>
+                        <span>Pagamento</span>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Forma de Pagamento:</div>
+                        <div class="info-value">Cartão de Crédito</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Parcelas:</div>
+                        <div class="info-value">3x de R$ 459,90</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Status:</div>
+                        <div class="info-value">Pagamento Aprovado</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="section-title">
+                    <i class="fas fa-barcode"></i>
+                    <span>Informações Adicionais</span>
+                </div>
+                <div class="additional-info">
+                    <p>Consulte pela Chave de Acesso em <strong>www.site-da-fazenda-sla-oq.com</strong></p>
+                    <p>Protocolo de autorização: 123456789012345</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="nota-footer">
+            <p>SEM VALOR FISCAL</p>
+            <p>© 2025 - Sistema de Nota Fiscal</p>
+        </div>
+    </div>
+</body>
+
+</html>
